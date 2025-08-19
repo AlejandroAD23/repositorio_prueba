@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html>
+	<head>
+	    <title>Formulario</title>
+        <link rel="stylesheet" href="estilo_form.css">
+	</head>
+	<body>
+	    <img src="img/UCAD.png" alt="UCAD">
+        <br><br>
+	    <form>
+	    	<label for="nombre">Nombre: </label>
+	    	<input type="text" id="nombre" nombre="nombre"><br><br>
+		
+	    	<label for="email">Email: </label>
+	    	<input type="email" id="email" email="email"><br><br>
+
+	    	<label for="edad">Selecciona tu edad: </label>
+	    	<select id="edad" name="edad">
+			<option value="">-- Selecciona una opción --</option>
+			<option value="joven">-- 1-25 --</option>	
+			<option value="adulto">-- 25-50 --</option>
+			<option value="viejo">-- 50-75 --</option>
+			<option value="lapida">-- 75-100 --</option>
+		</select><br><br>
+
+	    	<label>Genero: </label>
+		    <input type="radio" name="genero" value="m">Masculino
+		    <input type="radio" name="genero" value="f">Femenino<br><br>
+
+	    	<label>Intereses: </label>
+	    	<input type="checkbox" name="interes" value="musica">Musica
+	    	<input type="checkbox" name="interes" value="deporte">Deporte<br><br>
+
+	    	<label for="pais">Selecciona el pais: </label>
+	    	<select id="pais" name="pais">
+			<option value="">-- Selecciona una opción --</option>
+			<option value="mx">-- México --</option>	
+			<option value="co">-- Colombia --</option>
+			<option value="ar">-- Argentina --</option>
+			<option value="Mi casa">-- España --</option>
+	    	</select><br><br>
+
+	         <label for="carrera">Selecciona carrera: </label>
+		    <select id="carrera" name="carrera">
+			<option value="">-- Selecciona una opción --</option>
+			<option value="doc">-- Doctor --</option>	
+			<option value="ing">-- Ing. lo mejor --</option>
+			<option value="art">-- Artes --</option>
+			<option value="youtuber">-- Youtuber --</option>
+		    </select><br><br>
+
+	    	<label for="mensaje">Mensaje: </label><br>
+	    	<textarea id="mensaje" name="mensaje" rows="4" cols="40"></textarea><br><br>
+            
+	    	<input type="submit" value="Enviar">	
+		
+		</form>	
+	</body>
+</html>
